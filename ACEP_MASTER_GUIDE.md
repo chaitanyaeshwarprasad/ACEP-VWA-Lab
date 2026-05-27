@@ -14,6 +14,7 @@ Intentionally vulnerable. **Educational use on systems you own only.**
 
 - **Website**: https://chaitanyaeshwarprasad.com
 - **Instagram**: https://instagram.com/acep.tech.in.telugu
+- **Youtube**: https://youtube.com/@chaitanya.eshwar.prasad
 - **LinkedIn**: https://linkedin.com/in/chaitanya-eshwar-prasad
 - **GitHub**: https://github.com/chaitanyaeshwarprasad
 - **Twitter (X)**: https://x.com/CEP8055
