@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f5f5f7"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M600 210c-170 0-260 110-260 260v70c0 170 120 260 260 260s260-90 260-260v-70c0-150-90-260-260-260z" fill="#ffffff" stroke="rgba(17,24,39,0.18)" stroke-width="6"/>
+  <path d="M600 210c-160 0-240 105-240 250v10h480v-10c0-145-80-250-240-250z" fill="rgba(10,132,255,0.08)"/>
+  <rect x="575" y="260" width="50" height="120" rx="22" fill="rgba(17,24,39,0.18)"/>
+  <line x1="600" y1="380" x2="600" y2="650" stroke="rgba(17,24,39,0.12)" stroke-width="6"/>
+  <text x="600" y="720" font-family="system-ui,Segoe UI,Arial" font-size="44" text-anchor="middle" fill="rgba(17,24,39,0.55)">Mouse</text>
+</svg>

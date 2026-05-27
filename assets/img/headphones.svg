@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff2f7"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a84ff"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M360 430c0-150 108-270 240-270s240 120 240 270" fill="none" stroke="rgba(17,24,39,0.18)" stroke-width="32" stroke-linecap="round"/>
+  <rect x="270" y="410" width="150" height="220" rx="44" fill="#ffffff" stroke="rgba(17,24,39,0.18)" stroke-width="6"/>
+  <rect x="780" y="410" width="150" height="220" rx="44" fill="#ffffff" stroke="rgba(17,24,39,0.18)" stroke-width="6"/>
+  <rect x="300" y="450" width="90" height="140" rx="26" fill="url(#accent)" opacity="0.22"/>
+  <rect x="810" y="450" width="90" height="140" rx="26" fill="url(#accent)" opacity="0.22"/>
+  <text x="600" y="740" font-family="system-ui,Segoe UI,Arial" font-size="44" text-anchor="middle" fill="rgba(17,24,39,0.55)">Headphones</text>
+</svg>

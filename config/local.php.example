@@ -1,0 +1,14 @@
+<?php
+/**
+ * Copy to local.php for machine-specific settings.
+ * Kali setup script writes this automatically.
+ */
+
+// XAMPP (Windows) — optional fixed URL:
+// define('BASE_URL', 'http://localhost/ACEP%20VWA%20Lab/');
+
+// Kali/Linux — DB user (PHP cannot use MariaDB root via socket):
+// define('DB_HOST', 'localhost');
+// define('DB_USER', 'acep');
+// define('DB_PASS', 'acep123');
+// define('DB_NAME', 'acep_shop');

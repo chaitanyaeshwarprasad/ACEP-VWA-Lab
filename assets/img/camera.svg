@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f5f5f7"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="190" y="240" width="820" height="420" rx="48" fill="#ffffff" stroke="rgba(17,24,39,0.18)" stroke-width="6"/>
+  <rect x="290" y="200" width="220" height="120" rx="26" fill="#ffffff" stroke="rgba(17,24,39,0.18)" stroke-width="6"/>
+  <circle cx="650" cy="450" r="145" fill="#0a84ff" opacity="0.10"/>
+  <circle cx="650" cy="450" r="120" fill="#ffffff" stroke="rgba(17,24,39,0.18)" stroke-width="10"/>
+  <circle cx="650" cy="450" r="62" fill="#0a84ff" opacity="0.22"/>
+  <circle cx="910" cy="320" r="22" fill="#0a84ff" opacity="0.55"/>
+  <text x="600" y="720" font-family="system-ui,Segoe UI,Arial" font-size="44" text-anchor="middle" fill="rgba(17,24,39,0.55)">Camera</text>
+</svg>

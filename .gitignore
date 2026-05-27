@@ -1,0 +1,19 @@
+# Local config (DB passwords, custom BASE_URL)
+config/local.php
+
+# Student uploads (may contain web shells from labs)
+uploads/*
+!uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs / temp
+*.log
+*.tmp
