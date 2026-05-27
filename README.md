@@ -124,7 +124,8 @@ ACEP VWA Lab/
 ## Author links
 
 - **Website:** https://chaitanyaeshwarprasad.com  
-- **GitHub:** https://github.com/chaitanyaeshwarprasad  
+- **GitHub:** https://github.com/chaitanyaeshwarprasad
+- **Youtube:** https://www.youtube.com/@chaitanya.eshwar.prasad  
 - **LinkedIn:** https://linkedin.com/in/chaitanya-eshwar-prasad  
 - **Instagram:** https://instagram.com/acep.tech.in.telugu  
 - **YesWeHack:** https://yeswehack.com/hunters/chaitanya-eshwar-prasad  
